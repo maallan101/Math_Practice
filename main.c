@@ -100,6 +100,6 @@ void roundingOps() {
     // round up all the time
     printf("The rounded up answer is: %.0lf\n", ceil(result));
     // round "down" all the time
-    printf("The truncated answer is %.0lf\n", floor(result));
+    printf("The truncated answer is %.5lf\n", floor(result));
 
 }
