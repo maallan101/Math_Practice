@@ -95,7 +95,7 @@ void roundingOps() {
     scanf("%d", &number);
     result = sqrt(number);
     printf("The result is: %lf\n", result);
-    // rounding the regular way
+    //   rounding the regular way
     printf("The rounded answer is: %.0lf\n", round(result));
     // round up all the time
     printf("The rounded up answer is: %.0lf\n", ceil(result));
